@@ -1,0 +1,23 @@
+# Ignore compiled binaries
+*.exe
+*.out
+linkedlist
+test_individual
+test_header
+deleteEle
+insertionSort
+
+# Ignore build artifacts
+*.o
+*.obj
+
+# Ignore temporary files
+*.tmp
+*~
+
+# Ignore IDE files
+.idea/
+*.swp
+*.swo
+config.bat
+node_modules
